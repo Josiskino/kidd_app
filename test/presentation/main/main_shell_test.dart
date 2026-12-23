@@ -16,7 +16,7 @@ void main() {
       child: const KidApp(),
     );
 
-    await tester.tap(find.text('SWIPE FOR START'));
+    await tester.tap(find.text('Slide to start'));
     await tester.pumpAndSettle();
 
     expect(find.byType(NavigationBar), findsOneWidget);
@@ -32,7 +32,7 @@ void main() {
       child: const KidApp(),
     );
 
-    await tester.tap(find.text('SWIPE FOR START'));
+    await tester.tap(find.text('Slide to start'));
     await tester.pumpAndSettle();
 
     expect(find.byType(AdaptiveScaffold), findsWidgets);

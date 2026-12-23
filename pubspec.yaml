@@ -92,6 +92,16 @@ flutter:
   assets:
     - assets/images/starter_anime_collage.png
     - assets/images/starter_logo.png
+    - assets/fonts/fredoka-OFL.txt
+    - assets/fonts/nunito-OFL.txt
+
+  fonts:
+    - family: Fredoka
+      fonts:
+        - asset: assets/fonts/Fredoka.ttf
+    - family: Nunito
+      fonts:
+        - asset: assets/fonts/Nunito.ttf
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images
